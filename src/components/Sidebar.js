@@ -31,13 +31,13 @@ const Sidebar = () => {
       <div className={`sidebar ${isOpen ? 'open' : ''}`}>
         <div className="profile-section">
           <img
-            src="https://randomuser.me/api/portraits/men/32.jpg" // Replace with user's image
+            src="" // Replace with user's image
             alt="Profile"
             className="profile-img"
           />
           <div className="profile-details">
-            <div className="profile-name">Vando Da Cruz</div>
-            <div className="profile-email">vando.dacruz@example.com</div>
+            <div className="profile-name">ISAR Admin</div>
+            <div className="profile-email">admin@isaar.in</div>
           </div>
         </div>
 
